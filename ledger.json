@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.arc.results.ledger.v1",
+ "benchmark": "ARC-AGI-1 public evaluation",
+ "entries": [
+  {
+   "id": "DSL-baseline",
+   "n": 400,
+   "solved": 2,
+   "accuracy": 0.005,
+   "status": "COMPLETE",
+   "cost_usd": 0
+  },
+  {
+   "id": "Compositional-DSL",
+   "n": 400,
+   "solved": 3,
+   "accuracy": 0.0075,
+   "status": "COMPLETE",
+   "cost_usd": 0
+  },
+  {
+   "id": "E280-object-centric",
+   "n": 400,
+   "solved": 10,
+   "accuracy": 0.025,
+   "status": "COMPLETE",
+   "cost_usd": 0
+  },
+  {
+   "id": "Sonnet-5.5-subset",
+   "n": 150,
+   "solved": 29,
+   "accuracy": 0.193333,
+   "parseable_n": 34,
+   "parseable_accuracy": 0.852941,
+   "status": "BLOCKED_CREDIT_CORRECTED",
+   "cost_usd": 1.611858,
+   "note": "82 credit-blocked, 26 truncated; lower bound counts all failures wrong; not a full-set score"
+  }
+ ]
+}
